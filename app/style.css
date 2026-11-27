@@ -26,6 +26,7 @@ main { max-width: 1180px; margin: 0 auto; padding: 20px 24px 40px; }
 .count { color: var(--muted); font-style: italic; }
 .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
 .card { background: var(--card); border: 1px solid var(--line); padding: 16px; display: flex; flex-direction: column; }
+.card:hover { border-color: var(--accent); }
 .card h3 { margin: 8px 0 2px; font-size: 20px; line-height: 1.25; }
 .card h3 a { color: var(--ink); text-decoration: none; }
 .card h3 a:hover { text-decoration: underline; }
